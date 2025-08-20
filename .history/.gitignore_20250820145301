@@ -1,6 +1,9 @@
-# Node modules
+# Node dependencies
 node_modules/
 package-lock.json
+
+# Public assets (optional, only ignore if generated)
+public/
 
 # Logs
 npm-debug.log*
@@ -11,15 +14,16 @@ pnpm-debug.log*
 # Environment variables
 .env
 
-# OS files
+# OS-specific files
 .DS_Store
 Thumbs.db
 
-# Build output
+# Build output (compiled files)
 dist/
 build/
 
-# Large files
+# Large/binary files
 *.zip
 *.tar
 *.rar
+*.7z
