@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%- process.env.APPNAME %>
+    </title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.png">
+
+    <!-- js and css library -->
+    <link rel="stylesheet" href="/css/tailwindcss.css">
+    <script src="/js/jquery.js"></script>
+
+    <!-- font-family css -->
+    <link href="/font/poppins.css" rel="stylesheet">
+    <link rel="stylesheet" href="/font/fontawesome.css" />
+
+    <!-- datatable css and js -->
+    <link rel="stylesheet" type="text/css" href="/css/dataTables.css">
+    <link rel="stylesheet" type="text/css" href="/css/dataTablesmin.css">
+    <link rel="stylesheet" type="text/css" href="/css/responsivedataTablesmin.css">
+    <link rel="stylesheet" type="text/css" href="/css/jquery.multiselect.css">
+    <link rel="stylesheet" type="text/css" href="/css/multiselectstyle.css">
+   
+    <script type="text/javascript" src="/js/dataTables.js"></script>
+    <script type="text/javascript" src="/js/dataTablesmin.js"></script>
+    <script type="text/javascript" src="/js/dataTablesresponsivemin.js"></script>
+    <script type="text/javascript" src="/js/jquery.multiselect.js"></script>
+    <script type="text/javascript" src="/js/main.js"></script>
+    <script type="text/javascript" src="/js/scrollbar.js"></script>
+    
+
+    <!-- custom css and js -->
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+</head>
+
+<body>
+    
+    <div class="absolute inset-0" style="background-color:aliceblue;">
+        
+    </div>
+
+<div class="fixed inset-3 sm:inset-5 rounded-3xl p-2 sm:p-4 lg:p-5 xl:p-9 grid" id="manbody">
+    <div class="backdrop-blur-md p-8 w-full sm:w-96 lg:w-3/12 m-auto rounded-3xl" style="background: #0c0e0d1f;">
+        <div>
+            <div class="mb-3 ">
+                <div class="flex flex-row justify-center">
+                    <div class="my-auto"><img src="/images/logo.png" alt="" width="45px"></div>
+                </div>
+                <div class="flex flex-row justify-center">
+                    <div class="my-auto"><span class="col-span-5 text-2xl font-semibold" style="color: #5d8027;"><%- process.env.APPNAME %></span></div>
+                </div>
+            </div>
+            <div class="ml-2">
+                <div class="mb-4">
+                    <div class="text-3xl mb-1.5 tracking-wider font-semibold" style="text-align:center">Login</div>
+                    <div class="offcolor" style="text-align:center">Login to manage your account</div>
+                </div>
+                <div class="mb-5">
+                    <form method="POST" action="/login">
+                        <div class="mb-1">
+                            <div class="mb-1 font-medium">Email</div>
+                            <div><input type="email" name="username" id="username" class="loginfiled"></div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="mb-1 font-medium">Password</div>
+                            <div><input type="password" name="userpass" id="userpass" class="loginfiled"></div>
+                        </div>
+                        <div class="mb-1">
+                            <button class="loginbtn">Login</button>
+                        </div>
+                    </form>
+                </div>
+                <div>
+                    <div class="text-center">Hey, Enter your details to get login to your account</div>
+                    <div class="text-center mb-2">Copyright GameZop 2023</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
